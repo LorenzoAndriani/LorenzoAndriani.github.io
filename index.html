@@ -57,6 +57,7 @@
   .more{list-style:none;padding:0;margin:0;border-top:1px solid var(--rule)}
   .more li{display:grid;grid-template-columns:1.35fr 1fr;gap:40px;padding:22px 0;border-bottom:1px solid var(--rule)}
   .more b{font-size:22px;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
+  .more li{min-height:130px;align-items:center}
   .more b{display:flex;align-items:center;gap:12px}
   .more .logo{width:28px;height:28px;object-fit:contain;flex:none}
   .more span{color:var(--grey)}
@@ -87,7 +88,7 @@
   .contact{padding-bottom:64px}
   .contact p{max-width:var(--measure);margin:0 0 24px}
   .mail{display:inline-block;font-size:24px;font-weight:900;line-height:1;letter-spacing:-.03em;color:var(--signal);text-decoration:none;border-bottom:3px solid var(--signal);padding-bottom:4px;overflow-wrap:anywhere}
-  .contact .links{margin-top:40px;display:flex;gap:28px;color:var(--grey)}
+  .contact .links{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px 28px;font-size:20px;color:var(--grey)}
   footer{color:var(--grey);font-size:14px;padding:24px 0 40px}
 
   @media (max-width:820px){
@@ -97,6 +98,7 @@
     .head{gap:0}
     h2{margin-bottom:24px}
     .work{gap:20px}
+    .more li{min-height:0}
   }
   @media (prefers-reduced-motion:no-preference){
     .name{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
@@ -224,7 +226,7 @@
     <h2>Contatti</h2>
     <div>
       <a class="mail" href="mailto:lorenzo.andriani96@gmail.com">lorenzo.andriani96@gmail.com</a>
-      <div class="links"><a href="CV-Lorenzo-Andriani.pdf" download>CV in PDF</a></div>
+      <div class="links"><a href="tel:+393338030682">333 803 0682</a><a href="https://wa.me/393338030682" target="_blank" rel="noopener">WhatsApp</a><a href="https://www.linkedin.com/in/lorenzo-andriani-965519138/" target="_blank" rel="noopener">LinkedIn</a><a href="CV-Lorenzo-Andriani.pdf" download>CV in PDF</a></div>
     </div>
   </div>
 </section>
