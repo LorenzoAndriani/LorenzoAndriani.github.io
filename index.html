@@ -58,6 +58,10 @@
   .more b{font-size:22px;font-weight:900;text-transform:uppercase;letter-spacing:-.01em}
   .more span{color:var(--grey)}
 
+  /* clients */
+  ul.clients{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px}
+  ul.clients li{font-size:26px;font-weight:800;letter-spacing:-.01em;line-height:1.2;padding:16px 0;border-bottom:1px solid var(--rule)}
+
   /* skills */
   dl.skills{margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:28px 40px}
   dl.skills dt{font-weight:800}
@@ -86,7 +90,7 @@
   @media (max-width:820px){
     .page{padding:0 20px}
     .top{margin-bottom:12vh}.top nav{display:none}
-    .intro,.head,.work,.more li,dl.skills,dl.terms,ol.cv li{grid-template-columns:1fr;gap:12px}
+    .intro,.head,.work,.more li,ul.clients,dl.skills,dl.terms,ol.cv li{grid-template-columns:1fr;gap:12px}
     .intro .actions{justify-self:start}
     .head{gap:0}
     h2{margin-bottom:24px}
@@ -104,7 +108,7 @@
 <header class="hero">
   <div class="top">
     <span>Milano, freelance a partita IVA</span>
-    <nav><a href="#lavori">Lavori</a><a href="#competenze">Competenze</a><a href="#percorso">Percorso</a><a href="#collaborazione">Tariffa</a><a href="#contatti">Contatti</a></nav>
+    <nav><a href="#lavori">Lavori</a><a href="#clienti">Clienti</a><a href="#competenze">Competenze</a><a href="#percorso">Percorso</a><a href="#collaborazione">Tariffa</a><a href="#contatti">Contatti</a></nav>
   </div>
   <div class="who"><img class="avatar" src="foto.jpg?v=2" alt="Foto di Lorenzo Andriani" width="480" height="480"><h1 class="name">Lorenzo Andriani</h1></div>
   <div class="intro">
@@ -156,6 +160,20 @@
         <li><b>SEO, GEO e Meta Ads</b><span>Ottimizzazione continuativa dei siti dei clienti, anche per gli assistenti AI, e campagne Meta Ads per clienti B2C.</span></li>
       </ul>
     </div>
+  </div>
+</section>
+
+<section id="clienti">
+  <div class="head">
+    <h2>Clienti</h2>
+    <ul class="clients">
+      <li>Brand di alta moda</li>
+      <li>Gioiellerie di lusso</li>
+      <li>Compagnia di crociere di lusso</li>
+      <li>Etichetta musicale indipendente</li>
+      <li>Brand di un artista molto noto</li>
+      <li>Academy di formazione online</li>
+    </ul>
   </div>
 </section>
 
