@@ -31,6 +31,9 @@
   .top{display:flex;justify-content:space-between;font-size:15px;color:var(--grey);margin-bottom:12vh}
   .top nav a{margin-left:22px;text-decoration:none}
   .name{font-size:clamp(40px,6.6vw,88px);line-height:.92;font-weight:900;font-stretch:100%;text-transform:uppercase;letter-spacing:-.04em;margin:0 0 40px}
+  .who{display:flex;align-items:center;gap:clamp(16px,2.4vw,32px);margin:0 0 40px}
+  .who .name{margin:0}
+  .avatar{width:clamp(64px,8.4vw,112px);height:clamp(64px,8.4vw,112px);border-radius:50%;object-fit:cover;flex:none}
   .intro{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:end}
   .intro p{font-size:24px;line-height:1.35;margin:0;max-width:30ch}
   .intro p.rate{margin-top:16px;font-weight:900;font-size:24px;letter-spacing:-.01em}
@@ -103,7 +106,7 @@
     <span>Milano, freelance a partita IVA</span>
     <nav><a href="#lavori">Lavori</a><a href="#competenze">Competenze</a><a href="#percorso">Percorso</a><a href="#collaborazione">Tariffa</a><a href="#contatti">Contatti</a></nav>
   </div>
-  <h1 class="name">Lorenzo Andriani</h1>
+  <div class="who"><img class="avatar" src="foto.jpg" alt="Foto di Lorenzo Andriani" width="400" height="400"><h1 class="name">Lorenzo Andriani</h1></div>
   <div class="intro">
     <div><p>Sviluppo negozi Shopify, siti WordPress e applicazioni web in Angular.</p><p class="rate">30 €/h, 20 ore a settimana</p></div>
     <div class="actions"><a href="mailto:lorenzo.andriani96@gmail.com">Scrivimi</a><a href="CV-Lorenzo-Andriani.pdf" download>Scarica il CV</a></div>
