@@ -68,6 +68,10 @@
   ul.clients{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,1fr);gap:0 40px}
   ul.clients li{font-size:19px;font-weight:800;letter-spacing:-.01em;line-height:1.2;padding:0;min-height:60px;display:flex;align-items:center;border-bottom:1px solid var(--rule)}
 
+  .named{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;min-height:60px;border-bottom:1px solid var(--rule);margin-bottom:0}
+  .named b{font-size:19px;font-weight:800}
+  .named span{color:var(--grey)}
+
   /* skills */
   dl.skills{margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:28px 40px}
   dl.skills dt{font-weight:800}
@@ -97,7 +101,7 @@
   @media (max-width:820px){
     .page{padding:0 20px}
     .top{margin-bottom:12vh}.top nav{display:none}
-    .head,.work,.more li,ul.clients,dl.skills,dl.terms,ol.cv li{grid-template-columns:1fr;gap:12px}
+    .head,.work,.more li,ul.clients,.named,dl.skills,dl.terms,ol.cv li{grid-template-columns:1fr;gap:12px}
     .head{gap:0}
     h2{margin-bottom:24px}
     .work{gap:20px}
@@ -175,6 +179,11 @@
 <section id="clienti">
   <div class="head">
     <h2>Clienti</h2>
+    <div>
+    <div class="named">
+      <b>MySecretCase</b>
+      <span>Cliente passato, per attività di sviluppo Shopify, sviluppo WordPress e analisi SEO e GEO.</span>
+    </div>
     <ul class="clients">
       <li>Brand di alta moda</li>
       <li>Gioiellerie di lusso</li>
@@ -184,6 +193,7 @@
       <li>Academy di formazione online</li>
       <li>Brand di abbigliamento sportivo tecnico</li>
     </ul>
+    </div>
   </div>
 </section>
 
